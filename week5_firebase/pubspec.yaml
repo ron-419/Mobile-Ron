@@ -1,0 +1,31 @@
+name: week5_firebase
+description: "A new Flutter project for Week 5 authentication"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase packages
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.0
+  
+  # UI and state management
+  provider: ^6.1.1
+  cupertino_icons: ^1.0.8
+  
+  # Optional: For social login and secure storage
+  # google_sign_in: ^6.1.5
+  # flutter_secure_storage: ^9.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
